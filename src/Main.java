@@ -24,6 +24,8 @@ public class Main {
             System.out.println("Установите версию приложения для iOS по ссылке");
         } else if (android) {
             System.out.println("Установите версию приложения для Android по ссылке");
+        } else {
+            System.out.println("Приложение недоступно для Вашей ОС");
         }
         System.out.println("Задача 3");
         int year = 2028;
@@ -35,57 +37,59 @@ public class Main {
             System.out.println(year + " год не является високосным");
         }
         System.out.println("Задача 4");
-        int deliveryDistance = 19;
+        int deliveryDistance = 80;
         if (deliveryDistance >= 100) {
             System.out.println("Свыше 100 км доставка отсутствует");
         } else if (deliveryDistance < 20) {
             System.out.println("Доставка будет осуществлена в течение суток");
-        } else if (deliveryDistance <= 60 && deliveryDistance >= 20) {
+        } else if (deliveryDistance <= 60) {
             System.out.println("Доставка будет осуществлена в течение 2-ух суток");
         } else {
             System.out.println("Доставка будет осуществлена в течение 3-ех суток");
         }
         System.out.println("Задача 5");
-        int monthNumber = 10;
-        switch (monthNumber) {
-            case 1:
-                System.out.println("Январь. Зима.");
-                break;
-            case 2:
-                System.out.println("Февраль. Зима.");
-                break;
-            case 3:
-                System.out.println("Март. Весна.");
-                break;
-            case 4:
-                System.out.println("Апрель. Весна");
-                break;
-            case 5:
-                System.out.println("Май. Весна.");
-                break;
-            case 6:
-                System.out.println("Июнь. Лето.");
-                break;
-            case 7:
-                System.out.println("Июль. Лето.");
-                break;
-            case 8:
-                System.out.println("Август. Лето.");
-                break;
-            case 9:
-                System.out.println("Сентябрь. Осень.");
-                break;
-            case 10:
-                System.out.println("Октябрь. Осень.");
-                break;
-            case 11:
-                System.out.println("Ноябрь. Осень.");
-                break;
-            case 12:
-                System.out.println("Декабрь. Зима.");
-                break;
-            default:
-                System.out.println("Такого месяца нет!");
+        int monthNumber = 13;
+        if (monthNumber < 1 || monthNumber > 12) {
+            System.out.println("Такого месяца нет!");
+        } else {
+            switch (monthNumber) {
+                case 1:
+                    System.out.println("Январь. Зима.");
+                    break;
+                case 2:
+                    System.out.println("Февраль. Зима.");
+                    break;
+                case 3:
+                    System.out.println("Март. Весна.");
+                    break;
+                case 4:
+                    System.out.println("Апрель. Весна");
+                    break;
+                case 5:
+                    System.out.println("Май. Весна.");
+                    break;
+                case 6:
+                    System.out.println("Июнь. Лето.");
+                    break;
+                case 7:
+                    System.out.println("Июль. Лето.");
+                    break;
+                case 8:
+                    System.out.println("Август. Лето.");
+                    break;
+                case 9:
+                    System.out.println("Сентябрь. Осень.");
+                    break;
+                case 10:
+                    System.out.println("Октябрь. Осень.");
+                    break;
+                case 11:
+                    System.out.println("Ноябрь. Осень.");
+                    break;
+                case 12:
+                    System.out.println("Декабрь. Зима.");
+                    break;
+            }
         }
     }
 }
